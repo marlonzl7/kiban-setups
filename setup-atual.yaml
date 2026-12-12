@@ -9,6 +9,7 @@ tools:
   languages:
     - java
     - go
+    - rust
 
   utils:
     - git
