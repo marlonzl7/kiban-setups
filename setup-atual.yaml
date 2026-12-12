@@ -1,0 +1,20 @@
+version: 1
+tools:
+  containers:
+    - docker
+
+  editors:
+    - neovim
+
+  languages:
+    - java
+    - go
+
+  utils:
+    - git
+    - curl
+    - jq
+    - tree
+    - unzip
+    - zip
+    - xsel
